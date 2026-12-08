@@ -7,3 +7,4 @@
 ### Week 2
 
 Ground gemaakt, player aangemaakt, collisions aan gezet met ground, player movement, player jump
+Player animations, fall, jump, run, idle etc.
